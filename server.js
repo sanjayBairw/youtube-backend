@@ -54,7 +54,7 @@ app.use((req, res, next) => {
 // ======================
 // YOUTUBE API CONFIGURATION
 // ======================
-const YOUTUBE_API_KEY = process.env.YOUTUBE_API_KEY || 'AIzaSyBNyDb3gE_bJnq4kWe0fPWFPaX-03bmZVg';
+const YOUTUBE_API_KEY = process.env.YOUTUBE_API_KEY;
 const YOUTUBE_API_URL = 'https://www.googleapis.com/youtube/v3';
 
 console.log('YouTube API Key loaded:', YOUTUBE_API_KEY ? 'Yes (First 10 chars: ' + YOUTUBE_API_KEY.substring(0, 10) + '...)' : 'No');
